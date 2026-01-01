@@ -1,0 +1,16 @@
+<html>
+    <head>
+        <script src="CryptUtils.js"></script>
+    </head>
+    <body>
+        <script>
+            (async () => {
+
+            const passphrase = CryptUtil.generatePassphrase(32); 
+            console.log("passphrase =",passphrase);
+            const encrypted = await CryptUtil.encrypt("this Password.", passphrase);
+            console.log("entrypted = ", encrypted);
+             })();
+        </script>
+    </body>
+</html>
